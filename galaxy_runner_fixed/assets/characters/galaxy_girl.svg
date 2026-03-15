@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256">
+  <rect width="100%" height="100%" fill="#0b1220"/>
+  <circle cx="128" cy="96" r="56" fill="#1fb6ff"/>
+  <text x="50%" y="190" font-size="20" fill="#ffffff" text-anchor="middle" font-family="Arial">galaxy girl</text>
+</svg>

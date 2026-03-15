@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "key": "astronaut",
+    "displayName": "Astronaut",
+    "cost": 200,
+    "rarity": "common",
+    "ability": "coin_bonus"
+  },
+  {
+    "id": 2,
+    "key": "robot_runner",
+    "displayName": "Robot Runner",
+    "cost": 200,
+    "rarity": "common",
+    "ability": "magnet"
+  },
+  {
+    "id": 3,
+    "key": "alien_scout",
+    "displayName": "Alien Scout",
+    "cost": 200,
+    "rarity": "common",
+    "ability": "coin_bonus"
+  },
+  {
+    "id": 4,
+    "key": "space_cat",
+    "displayName": "Space Cat",
+    "cost": 200,
+    "rarity": "common",
+    "ability": "double_jump"
+  },
+  {
+    "id": 5,
+    "key": "galaxy_girl",
+    "displayName": "Galaxy Girl",
+    "cost": 0,
+    "rarity": "starter",
+    "ability": "magnet"
+  },
+  {
+    "id": 6,
+    "key": "star_princess",
+    "displayName": "Star Princess",
+    "cost": 1500,
+    "rarity": "epic",
+    "ability": "none"
+  },
+  {
+    "id": 7,
+    "key": "cyber_girl",
+    "displayName": "Cyber Girl",
+    "cost": 1500,
+    "rarity": "epic",
+    "ability": "magnet"
+  },
+  {
+    "id": 8,
+    "key": "nova_runner",
+    "displayName": "Nova Runner",
+    "cost": 700,
+    "rarity": "rare",
+    "ability": "magnet"
+  },
+  {
+    "id": 9,
+    "key": "cosmic_mage",
+    "displayName": "Cosmic Mage",
+    "cost": 200,
+    "rarity": "common",
+    "ability": "speed_boost"
+  },
+  {
+    "id": 10,
+    "key": "space_soldier",
+    "displayName": "Space Soldier",
+    "cost": 700,
+    "rarity": "rare",
+    "ability": "double_jump"
+  },
+  {
+    "id": 11,
+    "key": "tactical_commander",
+    "displayName": "Tactical Commander",
+    "cost": 200,
+    "rarity": "common",
+    "ability": "coin_bonus"
+  },
+  {
+    "id": 12,
+    "key": "cyber_trooper",
+    "displayName": "Cyber Trooper",
+    "cost": 700,
+    "rarity": "rare",
+    "ability": "shield"
+  },
+  {
+    "id": 13,
+    "key": "galactic_sniper",
+    "displayName": "Galactic Sniper",
+    "cost": 1500,
+    "rarity": "epic",
+    "ability": "magnet"
+  },
+  {
+    "id": 14,
+    "key": "space_panda",
+    "displayName": "Space Panda",
+    "cost": 200,
+    "rarity": "common",
+    "ability": "double_jump"
+  },
+  {
+    "id": 15,
+    "key": "rocket_kid",
+    "displayName": "Rocket Kid",
+    "cost": 700,
+    "rarity": "rare",
+    "ability": "magnet"
+  },
+  {
+    "id": 16,
+    "key": "galaxy_monkey",
+    "displayName": "Galaxy Monkey",
+    "cost": 200,
+    "rarity": "common",
+    "ability": "double_jump"
+  },
+  {
+    "id": 17,
+    "key": "plasma_warrior",
+    "displayName": "Plasma Warrior",
+    "cost": 700,
+    "rarity": "rare",
+    "ability": "shield"
+  },
+  {
+    "id": 18,
+    "key": "cyber_soldier",
+    "displayName": "Cyber Soldier",
+    "cost": 700,
+    "rarity": "rare",
+    "ability": "magnet"
+  },
+  {
+    "id": 19,
+    "key": "nova_guardian",
+    "displayName": "Nova Guardian",
+    "cost": 200,
+    "rarity": "common",
+    "ability": "coin_bonus"
+  },
+  {
+    "id": 20,
+    "key": "cosmic_dragon",
+    "displayName": "Cosmic Dragon",
+    "cost": 200,
+    "rarity": "common",
+    "ability": "coin_bonus"
+  },
+  {
+    "id": 21,
+    "key": "star_king",
+    "displayName": "Star King",
+    "cost": 0,
+    "rarity": "starter",
+    "ability": "speed_boost"
+  },
+  {
+    "id": 22,
+    "key": "galaxy_queen",
+    "displayName": "Galaxy Queen",
+    "cost": 200,
+    "rarity": "common",
+    "ability": "shield"
+  },
+  {
+    "id": 23,
+    "key": "infinity_robot",
+    "displayName": "Infinity Robot",
+    "cost": 0,
+    "rarity": "starter",
+    "ability": "coin_bonus"
+  },
+  {
+    "id": 24,
+    "key": "universe_titan",
+    "displayName": "Universe Titan",
+    "cost": 0,
+    "rarity": "starter",
+    "ability": "coin_bonus"
+  },
+  {
+    "id": 25,
+    "key": "baby_alien",
+    "displayName": "Baby Alien",
+    "cost": 0,
+    "rarity": "starter",
+    "ability": "magnet"
+  },
+  {
+    "id": 26,
+    "key": "space_panda_2",
+    "displayName": "Space Panda 2",
+    "cost": 1500,
+    "rarity": "epic",
+    "ability": "none"
+  },
+  {
+    "id": 27,
+    "key": "rocket_kid_2",
+    "displayName": "Rocket Kid 2",
+    "cost": 700,
+    "rarity": "rare",
+    "ability": "speed_boost"
+  },
+  {
+    "id": 28,
+    "key": "astro_knight",
+    "displayName": "Astro Knight",
+    "cost": 200,
+    "rarity": "common",
+    "ability": "magnet"
+  },
+  {
+    "id": 29,
+    "key": "cosmic_pirate",
+    "displayName": "Cosmic Pirate",
+    "cost": 700,
+    "rarity": "rare",
+    "ability": "magnet"
+  },
+  {
+    "id": 30,
+    "key": "star_explorer",
+    "displayName": "Star Explorer",
+    "cost": 200,
+    "rarity": "common",
+    "ability": "none"
+  }
+]

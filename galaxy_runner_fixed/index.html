@@ -1,0 +1,34 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>Galaxy Runner ULTRA</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="manifest" href="manifest.json" />
+</head>
+<body>
+  <header>
+    <h1>🚀 Galaxy Runner ULTRA</h1>
+  </header>
+  <main>
+    <div id="menu">
+      <button id="playBtn">Play</button>
+      <button id="charactersBtn">Characters</button>
+      <button id="shopBtn">Shop</button>
+    </div>
+    <canvas id="gameCanvas" width="420" height="650" aria-label="Game canvas"></canvas>
+    <div id="hud">
+      <span id="score">Score: 0</span>
+      <span id="coins">Coins: 0</span>
+    </div>
+  </main>
+  <script src="game.js"></script>
+  <script>
+    if('serviceWorker' in navigator){
+      navigator.serviceWorker.register('sw.js').catch(()=>{});
+    }
+  </script>
+</body>
+</html>
